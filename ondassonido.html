@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Aprende sobre Ondas y Sonido">
+    <title>Aprende - Ondas y Sonido Completo</title>
+
+    <!-- Custom fonts -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <!-- Custom styles -->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <style>
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 8px;
+        }
+
+        .wave-card {
+            border-left: 5px solid #36b9cc;
+        }
+
+        .formula-box {
+            background-color: #f8f9fc;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px dashed #36b9cc;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .concept-badge {
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+
+    <div id="wrapper">
+
+        <!-- Sidebar (Navegación completa) -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15"><i class="fas fa-atom"></i></div>
+                <div class="sidebar-brand-text mx-3">Aprende Física</div>
+            </a>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html"><i class="fas fa-fw fa-home"></i><span>Bienvenidos</span></a>
+            </li>
+            <hr class="sidebar-divider">
+            <div class="sidebar-heading">Módulos</div>
+            <li class="nav-item">
+                <a class="nav-link" href="magnitudes.html"><i
+                        class="fas fa-fw fa-ruler-combined"></i><span>Magnitudes</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="cinematica.html"><i
+                        class="fas fa-fw fa-running"></i><span>Cinemática</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="leyesdenewton.html"><i class="fas fa-fw fa-dumbbell"></i><span>Leyes de
+                        Newton</span></a>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="ondassonido.html"><i class="fas fa-fw fa-volume-up"></i><span>Ondas y
+                        Sonido</span></a>
+            </li>
+            <hr class="sidebar-divider d-none d-md-block">
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+        </ul>
+
+        <div id="content-wrapper" class="d-flex flex-column">
+            <div id="content">
+
+                <!-- Topbar -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+                    <h1 class="h4 mb-0 text-gray-800 ml-3 font-weight-bold text-info">Explorando las Ondas y el Sonido
+                    </h1>
+                </nav>
+
+                <div class="container-fluid">
+                    <div class="row">
+
+                        <!-- Columna Principal -->
+                        <div class="col-lg-8">
+
+                            <!-- SECCIÓN 1: NATURALEZA DE LAS ONDAS -->
+                            <div class="card shadow mb-4 wave-card">
+                                <div class="card-header py-3 bg-info">
+                                    <h6 class="m-0 font-weight-bold text-white">1. ¿Qué es una Onda? </h6>
+                                </div>
+                                <div class="card-body">
+                                    <p>Las ondas son perturbaciones que transportan <strong>energía</strong>. Un ejemplo
+                                        claro es una piedra cayendo en un estanque: el agua sube y baja (vibra), pero el
+                                        agua misma no se traslada hasta la orilla, solo la energía del impacto.</p>
+
+                                    <h6 class="font-weight-bold">Partes de la Onda:</h6>
+                                    <div class="text-center my-4">
+                                        <img src="https://s1.significados.com/foto/partes-de-una-onda.jpg?class=article"
+                                            alt="Anatomía de la onda" class="img-fluid rounded border shadow">
+                                    </div>
+
+                                    <div class="row mt-3">
+                                        <div class="col-md-6">
+                                            <ul>
+                                                <li><strong>Periodo (T):</strong> Tiempo que tarda una onda completa en
+                                                    pasar.</li>
+                                                <li><strong>Frecuencia (f):</strong> Número de ondas por segundo (se
+                                                    mide en Hertz, Hz).</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <ul>
+                                                <li><strong>Amplitud (A):</strong> Altura de la cresta (mide la
+                                                    energía).</li>
+                                                <li><strong>Longitud ($\lambda$):</strong> Distancia entre dos crestas.
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="video-container">
+                                        <iframe src="https://youtube.com/embed/0EPA36B6PTQ?si=zXoKY86h3qSgvfbc"
+                                            frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- SECCIÓN 2: FENÓMENOS ONDULATORIOS -->
+                            <div class="card shadow mb-4 wave-card" style="border-left-color: #1cc88a;">
+                                <div class="card-header py-3 bg-success">
+                                    <h6 class="m-0 font-weight-bold text-white">2. Comportamiento de las Ondas</h6>
+                                </div>
+                                <div class="card-body">
+                                    <p>Las ondas interactúan con su entorno de formas fascinantes:</p>
+                                    <div class="row">
+                                        <div class="col-md-4 text-center">
+                                            <span class="badge badge-success concept-badge text-white">Reflexión</span>
+                                            <p class="small">Cuando la onda rebota (como el eco).</p>
+                                        </div>
+                                        <div class="col-md-4 text-center">
+                                            <span class="badge badge-success concept-badge text-white">Refracción</span>
+                                            <p class="small">Cuando cambia de velocidad al pasar de un material a otro.
+                                            </p>
+                                        </div>
+                                        <div class="col-md-4 text-center">
+                                            <span class="badge badge-success concept-badge text-white">Difracción</span>
+                                            <p class="small">Cuando rodea un obstáculo o pasa por una rendija.</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-center">
+                                        <img src="https://www.lifeder.com/wp-content/uploads/2020/05/fen%C3%B3menos-ondulatorios-lifeder.jpg"
+                                            class="img-fluid rounded mt-2" alt="Fenómenos">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- SECCIÓN 3: ACÚSTICA (SONIDO) -->
+                            <div class="card shadow mb-4 wave-card" style="border-left-color: #f6c23e;">
+                                <div class="card-header py-3 bg-warning">
+                                    <h6 class="m-0 font-weight-bold text-white">3. El Sonido y el Efecto Doppler</h6>
+                                </div>
+                                <div class="card-body">
+                                    <p>El sonido viaja a unos <strong>340 m/s</strong> en el aire. Pero, ¿sabías que si
+                                        la fuente de sonido se mueve, el tono cambia?</p>
+
+                                    <h6 class="font-weight-bold">El Efecto Doppler:</h6>
+                                    <p>Es por eso que una ambulancia suena más *aguda* cuando se acerca y más *grave*
+                                        cuando se aleja. Las ondas se "comprimen" al acercarse.</p>
+
+                                    <div class="text-center my-4">
+                                        <img src="https://blog.unicoos.com/wp-content/uploads/2024/08/Efecto-Doppler.webp"
+                                            class="img-fluid rounded" style="max-height: 200px;">
+                                    </div>
+
+                                    <div class="video-container">
+                                        <iframe src="https://youtube.com/embed/FRWDQCmpZ1A?si=8qeqRDVHShC63CoL"
+                                            frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Columna Lateral -->
+                        <div class="col-lg-4">
+
+                            <!-- Laboratorio Virtual -->
+                            <div class="card shadow mb-4">
+                                <div class="card-header py-3 bg-success text-white">
+                                    <h6 class="m-0 font-weight-bold">Laboratorio Virtual</h6>
+                                </div>
+                                <div class="card-body text-center">
+                                    <p class="small">Interactúa con ondas de agua, sonido y luz.</p>
+                                    <a href="https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html?locale=es"
+                                        target="_blank" class="btn btn-success btn-icon-split">
+                                        <span class="icon text-white-50"><i class="fas fa-flask"></i></span>
+                                        <span class="text">Abrir Simulador</span>
+                                    </a>
+                                    <img src="https://thumbs.dreamstime.com/b/dise%C3%B1o-vectorial-de-las-ondas-sonido-al-aire-libre-ilustraci%C3%B3n-sonoras-procedentes-altavoces-con-%C3%A1rboles-y-elementos-380892056.jpg"
+                                        class="img-fluid mt-3 rounded">
+                                </div>
+                            </div>
+
+                            <!-- Talleres -->
+                            <div class="card shadow mb-4">
+                                <div class="card-header py-3 bg-danger text-white text-center">
+                                    <h6 class="m-0 font-weight-bold">Material de Trabajo</h6>
+                                </div>
+                                <div class="card-body">
+                                    <div class="row text-center">
+                                        <div class="col-6 border-right">
+                                            <a href="https://drive.google.com/file/d/1Xa5nqmvT1EMDuEaosbx8ePkVYx_rJR1r/view?usp=sharing" class="btn btn-danger btn-circle btn-lg shadow-sm"><i
+                                                    class="fas fa-file-pdf"></i></a>
+                                            <p class="mt-2 font-weight-bold mb-0">Taller</p>
+                                        </div>
+                                        <div class="col-6">
+                                            <a href="https://drive.google.com/file/d/1uBd_BSTMkjrceea_aXw_4oofYOMDxu9q/view?usp=sharing" class="btn btn-success btn-circle btn-lg shadow-sm"><i
+                                                    class="fas fa-check"></i></a>
+                                            <p class="mt-2 font-weight-bold mb-0">Respuestas</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Videos Rápidos -->
+                            <div class="card shadow mb-4">
+                                <div class="card-header py-3 bg-light">
+                                    <h6 class="m-0 font-weight-bold text-primary">Videos Rápidos</h6>
+                                </div>
+                                <div class="card-body p-2">
+                                    <p class="small font-weight-bold mb-1" style="color:#36b9cc">¿Por qué hay eco?</p>
+                                    <div class="video-container mb-2"><iframe src="https://youtube.com/embed/Zgdn_7VgWSY?si=d6H-4TT4Q7h5LRvX"
+                                            frameborder="0"></iframe></div>
+                                    <p class="small font-weight-bold mb-1" style="color:#f6c23e">Visualizando el sonido
+                                    </p>
+                                    <div class="video-container"><iframe src="https://youtube.com/embed/0oKt42JUVGU?si=yzbtm_HD2iEoRAb2"
+                                            frameborder="0"></iframe></div>
+
+                                    <p class="small font-weight-bold mb-1" style="color: #ff0000;">El origen de las Ondas electromagnéticas
+                                    </p>
+                                    <div class="video-container"><iframe src="https://youtube.com/embed/cKKM9boWqZs?si=OUqUgR8xWBUWtSun"
+                                            frameborder="0"></iframe></div>
+
+                                    <p class="small font-weight-bold mb-1" style="color: #808000;"> Ondas - Fórmulas y ejemplos
+                                    </p>
+                                    <div class="video-container"><iframe src="https://youtube.com/embed/wvEkOu2lpMM?si=QCn7PedK5FsIUJLv"
+                                            frameborder="0"></iframe></div>
+
+                                    <p class="small font-weight-bold mb-1" style="color: #0000ff;"> 😎✌ONDAS ✅Ejercicio de ONDAS ✅Longitud de ONDA 💥ondas FISICA 🔴Movimiento Ondulatorio
+                                    </p>
+                                    <div class="video-container"><iframe src="https://youtube.com/embed/L1j_TJ137Eg?si=uHy_rd9WPJYzfO5q"
+                                            frameborder="0"></iframe></div>
+
+                                    <p class="small font-weight-bold mb-1" style="color: #62ff00;"> Ondas Mecánicas y Electromagnéticas
+                                    </p>
+                                    <div class="video-container"><iframe src="https://youtube.com/embed/FRLV0b-o6MM?si=swkZeH-NqvRoEUty"
+                                            frameborder="0"></iframe></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>

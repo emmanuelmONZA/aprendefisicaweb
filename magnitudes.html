@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Aprende sobre magnitudes físicas y unidades de forma sencilla">
+    <meta name="author" content="">
+
+    <title>Aprende - Magnitudes físicas y unidades</title>
+
+    <!-- Custom fonts -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <!-- Custom styles -->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <style>
+        .pdf-links {
+            display: flex;
+            justify-content: space-around;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid #e3e6f0;
+        }
+
+        .pdf-link {
+            width: 120px;
+            text-align: center;
+            color: #5a5c69;
+            text-decoration: none;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .pdf-link:hover {
+            color: #c0392b;
+            text-decoration: none;
+            transform: translateY(-2px);
+        }
+
+        .pdf-icon {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 3.5rem;
+            color: #e74a3b;
+        }
+
+        .pdf-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            line-height: 1.25;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar (adaptado similar al anterior) -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15">
+                    <i class="fas fa-atom"></i>
+                </div>
+                <div class="sidebar-brand-text mx-3">Aprende Física</div>
+            </a>
+
+            <hr class="sidebar-divider my-0">
+
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Bienvenidos</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider">
+
+            <div class="sidebar-heading">Básico</div>
+
+            <li class="nav-item">
+                <a class="nav-link" href="buttons.html">
+                    <i class="fas fa-fw fa-book"></i>
+                    <span>¿Qué es la Física?</span>
+                </a>
+            </li>
+
+            <li class="nav-item active">
+                <a class="nav-link" href="magnitudes.html">
+                    <i class="fas fa-fw fa-ruler"></i>
+                    <span>Magnitudes y Unidades</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider">
+
+            <div id="collapsePages" class="collapse" aria-labelledby="headingPages" data-parent="#accordionSidebar">
+                <div class="bg-white py-2 collapse-inner rounded">
+
+                </div>
+            </div>
+            </li>
+
+        </ul>
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <!-- Topbar (igual que antes) -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
+                        <i class="fa fa-bars"></i>
+                    </button>
+
+                    <form
+                        class="d-none d-sm-inline-block form-inline mr-auto ml-md-3 my-2 my-md-0 mw-100 navbar-search">
+                        <div class="input-group">
+                            <input type="text" class="form-control bg-light border-0 small" placeholder="Buscar..."
+                                aria-label="Search" aria-describedby="basic-addon2">
+                            <div class="input-group-append">
+                                <button class="btn btn-primary" type="button">
+                                    <i class="fas fa-search fa-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <ul class="navbar-nav ml-auto">
+                        <!-- ... resto del topbar ... -->
+                    </ul>
+                </nav>
+
+                <!-- Begin Page Content -->
+                <div class="container-fluid">
+
+                    <h1 class="h3 mb-4 text-gray-800">Magnitudes físicas y unidades</h1>
+
+                    <div class="row">
+
+                        <div class="col-lg-8">
+
+                            <!-- Card principal: explicación -->
+                            <div class="card shadow mb-4">
+                                <div class="card-header py-3">
+                                    <h6 class="m-0 font-weight-bold text-primary">¿Qué son las magnitudes físicas y cómo
+                                        las medimos?</h6>
+                                </div>
+                                <div class="card-body">
+                                    <p><strong>Una magnitud física es cualquier propiedad que podemos medir</strong>,
+                                        como la longitud, la masa, el tiempo o la temperatura. En física, para describir
+                                        el mundo necesitamos números precisos, no solo decir "es grande" o "es pesado".
+                                    </p>
+
+                                    <p><strong>¿Qué es medir?</strong> Medir es comparar una propiedad con una unidad de
+                                        referencia conocida. Por ejemplo, para saber cuánto mide una mesa, la comparamos
+                                        con un metro (unidad). El resultado siempre es un número + una unidad (ej: 1.5
+                                        metros).</p>
+
+                                    <p>El <strong>Sistema Internacional de Unidades (SI)</strong> es el que usamos en
+                                        todo el mundo para que todos hablemos el mismo idioma. Tiene 7 magnitudes
+                                        básicas:</p>
+
+                                    <ul>
+                                        <li>Longitud → metro (m)</li>
+                                        <li>Masa → kilogramo (kg)</li>
+                                        <li>Tiempo → segundo (s)</li>
+                                        <li>Temperatura → kelvin (K) — pero usamos mucho °C</li>
+                                        <li>Corriente eléctrica → amperio (A)</li>
+                                        <li>Cantidad de sustancia → mol (mol)</li>
+                                        <li>Intensidad luminosa → candela (cd)</li>
+                                    </ul>
+
+                                    <p>De estas básicas salen muchas otras derivadas, como velocidad (m/s), fuerza
+                                        (newton), área (m²), etc.</p>
+
+                                    <div class="text-center mb-4">
+                                        <img src="https://juanmacabrera.wordpress.com/wp-content/uploads/2019/12/b.png?w=764"
+                                            alt="Magnitudes físicas y unidades SI"
+                                            class="img-fluid rounded mx-auto d-block"
+                                            style="max-width: 80%; height: auto;">
+                                    </div>
+
+                                    <p class="small text-center">Las magnitudes se miden con unidades estandarizadas
+                                        para que todos obtengamos los mismos resultados</p>
+                                </div>
+                            </div>
+
+                            <!-- Card subtemas: conversión y notación -->
+                            <div class="card shadow mb-4">
+                                <div class="card-header py-3">
+                                    <h6 class="m-0 font-weight-bold text-primary">Conversión de unidades y notación
+                                        científica</h6>
+                                </div>
+                                <div class="card-body">
+                                    <p><strong>Conversión de unidades</strong>: A veces necesitamos cambiar de unidad
+                                        (ej: de km a m, de cm a mm). Se hace multiplicando por factores de conversión
+                                        (como fracciones equivalentes a 1).</p>
+
+                                    <ul>
+                                        <li>Ejemplo: 2 km = ? m → 2 km × (1000 m / 1 km) = 2000 m</li>
+                                        <li>Ejemplo: 500 cm = ? m → 500 cm × (1 m / 100 cm) = 5 m</li>
+                                        <li>Ejemplo: 3 horas = ? segundos → 3 h × (60 min / 1 h) × (60 s / 1 min) =
+                                            10800 s</li>
+                                    </ul>
+
+                                    <p><strong>Notación científica</strong>: Sirve para escribir números muy grandes o
+                                        muy pequeños de forma corta. Se escribe como: un número entre 1 y 10
+                                        multiplicado por una potencia de 10.</p>
+
+                                    <ul>
+                                        <li>Ejemplo: 5 000 000 = 5 × 10⁶</li>
+                                        <li>Ejemplo: 0.00034 = 3.4 × 10⁻⁴</li>
+                                        <li>Ejemplo: La distancia al Sol ≈ 1.5 × 10⁸ km (150 millones de km)</li>
+                                        <li>Ejemplo: Masa de un electrón ≈ 9.1 × 10⁻³¹ kg</li>
+                                    </ul>
+
+                                    <p>¡Es muy útil en física porque evita escribir muchos ceros!</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Columna derecha: Videos -->
+                        <div class="col-lg-4">
+
+                            <div class="card shadow mb-4">
+                                <div class="card-header py-3">
+                                    <h6 class="m-0 font-weight-bold text-primary">Videos para entender mejor</h6>
+                                </div>
+                                <div class="card-body">
+                                    <p>Mira estos videos cortos y claros (en español, perfectos para secundaria):</p>
+
+                                    <div class="embed-responsive embed-responsive-16by9 mb-4">
+                                        <iframe class="embed-responsive-item"
+                                            src="https://www.youtube.com/embed/f_V5o9tfrhQ"
+                                            title="Magnitudes y unidades de medición" allowfullscreen></iframe>
+                                    </div>
+                                    <p class="small text-center mb-4"><strong>Magnitudes y unidades (explicación
+                                            básica)</strong></p>
+
+                                    <div class="embed-responsive embed-responsive-16by9 mb-4">
+                                        <iframe class="embed-responsive-item"
+                                            src="https://www.youtube.com/embed/qFOTQ7yMtzk"
+                                            title="Magnitudes físicas fundamentales y derivadas"
+                                            allowfullscreen></iframe>
+                                    </div>
+                                    <p class="small text-center mb-4"><strong>Magnitudes fundamentales y
+                                            derivadas</strong></p>
+
+                                    <div class="embed-responsive embed-responsive-16by9">
+                                        <iframe class="embed-responsive-item"
+                                            src="https://www.youtube.com/embed/fYBFpz3ly28"
+                                            title="Notación científica super fácil" allowfullscreen></iframe>
+                                    </div>
+                                    <p class="small text-center"><strong>Notación científica para principiantes</strong>
+                                    </p>
+
+
+
+
+
+                                    <h4 class="mt-4 mb-3 text-center font-weight-bold">
+                                        Ejercicios de Magnitudes
+                                    </h4>
+
+                                    <div class="pdf-links">
+                                        <a class="pdf-link"
+                                            href="https://drive.google.com/file/d/1toaNHKUzZLkumdKCxffNhB5Du7jh5Y4d/view?usp=sharing"
+                                            target="_blank" rel="noopener noreferrer">
+                                            <i class="fas fa-file-pdf pdf-icon"></i>
+                                            <span class="pdf-title">Magnitud ejercicios</span>
+                                        </a>
+                                        <a class="pdf-link"
+                                            href="https://drive.google.com/file/d/13ML-W2rIJHMORS7k7N-5T5hIBIK26aST/view?usp=sharing"
+                                            target="_blank" rel="noopener noreferrer">
+                                            <i class="fas fa-file-pdf pdf-icon"></i>
+                                            <span class="pdf-title">Solución ejercicios</span>
+                                        </a>
+                                    </div>
+                                    <div class="text-center my-4">
+                                        <h5 class="font-weight-bold mb-3"></h5>
+                                        <img src="https://www.ecured.cu/images/c/c7/F87c8e4a-196b-405d-b69b-ffd770f38d3b.jpg"
+                                            alt="Magnitudes físicas" class="img-fluid rounded shadow">
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- /.container-fluid -->
+
+            </div>
+            <!-- End of Main Content -->
+
+            <!-- Footer -->
+            <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span></span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+        <!-- End of Content Wrapper -->
+
+    </div>
+    <!-- End of Page Wrapper -->
+
+    <!-- Scroll to Top -->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+    <!-- Logout Modal -->
+    <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">¿Listo para salir?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">Selecciona "Logout" si estás listo para terminar la sesión.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancelar</button>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="js/sb-admin-2.min.js"></script>
+
+</body>
+
+</html>
